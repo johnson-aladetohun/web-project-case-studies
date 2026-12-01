@@ -2,6 +2,10 @@
 
 A runnable, dependency-free engineering exercise for support teams: prioritise open incidents by deadline, show breached service targets and resolve incidents from a browser interface.
 
+## Open without installing anything
+
+[Open the standalone HTML file on GitHub](standalone.html), use **Download raw file**, then open the downloaded file in your browser. The file embeds the same business rules as the modular application and makes no network requests. Invoice storage depends on the browser's local-file storage policy. The modular HTTP-server instructions below remain the recommended development setup.
+
 ## Run locally
 
 From this directory, run `python3 -m http.server 8000` and open http://localhost:8000. Add tickets with different priorities and resolve them. Data is intentionally in memory and resets when the page reloads.
