@@ -11,6 +11,13 @@ Selected project case studies and **clearly labeled original technical exercises
 
 [Invoice Ledger — payment reconciliation demo](examples/invoice-ledger/README.md) — runnable JavaScript application with exact money arithmetic, partial payments, duplicate-payment protection, browser persistence, JSON export and 14 automated rule checks. AI-assisted portfolio exercise.
 
+## Download and run the demos
+
+- [Support Queue — self-contained HTML](examples/support-queue/standalone.html)
+- [Invoice Ledger — self-contained HTML](examples/invoice-ledger/standalone.html)
+
+Open the file on GitHub, select **Download raw file**, and launch it in a browser. No installation or external service is required. The source and regression tests remain separately available in the project directories. Both embedded scripts passed Node.js syntax checks and 22 business-rule assertions; browser acceptance testing remains unverified. [Automated regression workflow](.github/workflows/portfolio-demo-tests.yml).
+
 ## Where to start
 
 | Interested in… | View this | Why |
