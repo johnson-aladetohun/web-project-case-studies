@@ -2,6 +2,10 @@
 
 A runnable browser-based invoice and payment-recording exercise. It demonstrates integer money arithmetic, partial settlements, payment idempotency, persistent browser state, and a simple responsive interface.
 
+## Open without installing anything
+
+[Open the standalone HTML file on GitHub](standalone.html), use **Download raw file**, then open the downloaded file in your browser. The file embeds the same business rules as the modular application and makes no network requests. Invoice storage depends on the browser's local-file storage policy. The modular HTTP-server instructions below remain the recommended development setup.
+
 ## Run
 
 ```sh
