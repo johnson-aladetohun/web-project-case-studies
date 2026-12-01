@@ -45,6 +45,10 @@ The case-study folders describe project features and areas of work. They are **n
 17. [Amandla Institute](amandla-institute/README.md)
 18. [StratoLift](stratolift/README.md)
 
+## Upstream technical references
+
+[Upstream engineering project references](upstream-project-references.md) — ten public projects published by `oprahayo`, covering full-stack commerce, learning platforms, payments, mobile apps and civic technology. These are separately attributed study references, not claims of personal authorship or contribution. See the original repositories for source and history.
+
 ## Skills represented
 
 - WordPress themes, plugins, WooCommerce and website maintenance
