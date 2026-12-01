@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Support Queue</title>
+<style>body{font:16px system-ui;max-width:820px;margin:40px auto;padding:0 20px;color:#17233b;background:#f7f8fb}h1{font-size:2rem}form,section{background:white;border:1px solid #dce1e8;border-radius:12px;padding:20px;margin:16px 0}label{display:block;margin:12px 0}input,select,button{font:inherit;padding:8px;max-width:100%}button{cursor:pointer;background:#173d79;color:white;border:0;border-radius:6px}article{padding:12px 0;border-top:1px solid #ddd}article button{margin-left:12px}small{color:#526079}</style>
+<h1>Support Queue</h1><p>Local demonstration of deadline-based incident triage. No customer data is sent anywhere.</p>
+<form id="new"><label>Ticket title <input id="title" required maxlength="100"></label><label>Priority <select id="priority"><option>normal</option><option>urgent</option><option>high</option><option>low</option></select></label><button>Add incident</button></form>
+<section><h2>Active incidents</h2><p id="stats" aria-live="polite"></p><div id="queue"></div></section>
+<script type="module">
+import {summarize} from './queue.mjs';
+let tickets=[];let serial=0;
+const $=id=>document.getElementById(id);
+function render(){const data=summarize(tickets,Date.now());$('stats').textContent=data.active.length+' active · '+data.breached+' overdue · '+data.resolved+' resolved';$('queue').replaceChildren();for(const t of data.active){const row=document.createElement('article');const title=document.createElement('strong');title.textContent=t.title;const detail=document.createElement('p');detail.textContent=t.priority+' · '+(t.breached?'Overdue':t.remaining+' minutes remaining');const button=document.createElement('button');button.textContent='Resolve';button.addEventListener('click',()=>{t.status='resolved';tickets=tickets.map(x=>x.id===t.id?{...x,status:'resolved'}:x);render()});row.append(title,detail,button);$('queue').append(row)}}
+$('new').addEventListener('submit',e=>{e.preventDefault();const title=$('title').value.trim();if(!title)return;tickets.push({id:String(++serial),title,priority:$('priority').value,status:'open',createdAt:Date.now()});$('new').reset();render()});render();setInterval(render,15000);
+</script></html>
