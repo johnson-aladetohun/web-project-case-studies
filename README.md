@@ -4,9 +4,12 @@ Selected project case studies and **clearly labeled original technical exercises
 
 **Contact:** [johnson@iworksgt.com](mailto:johnson@iworksgt.com) · [LinkedIn](https://www.linkedin.com/in/johnson-aladetohun-4a1b26437/) · [GitHub profile](https://github.com/johnson-aladetohun)
 
-## Featured runnable project
+## Featured runnable projects
 
 [Support Queue — incident triage demo](examples/support-queue/README.md) — AI-assisted portfolio exercise with browser interface, deadline-based prioritisation, source code and eight automated business-rule checks. Not a client deployment.
+
+
+[Invoice Ledger — payment reconciliation demo](examples/invoice-ledger/README.md) — runnable JavaScript application with exact money arithmetic, partial payments, duplicate-payment protection, browser persistence, JSON export and 14 automated rule checks. AI-assisted portfolio exercise.
 
 ## Where to start
 
