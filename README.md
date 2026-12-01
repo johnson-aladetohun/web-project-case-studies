@@ -4,6 +4,10 @@ Selected project case studies and **clearly labeled original technical exercises
 
 **Contact:** [johnson@iworksgt.com](mailto:johnson@iworksgt.com) · [LinkedIn](https://www.linkedin.com/in/johnson-aladetohun-4a1b26437/) · [GitHub profile](https://github.com/johnson-aladetohun)
 
+## Featured runnable project
+
+[Support Queue — incident triage demo](examples/support-queue/README.md) — AI-assisted portfolio exercise with browser interface, deadline-based prioritisation, source code and eight automated business-rule checks. Not a client deployment.
+
 ## Where to start
 
 | Interested in… | View this | Why |
